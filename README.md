@@ -9,4 +9,4 @@ CS (AI & ML) undergrad. Currently interning at AIVOA and looking for Summer 2027
 * **[Transformer Observability & Serving Lab](https://github.com/abhinotnow/sentiment-analysis-using-transformers)** ([Live](https://transformer-observability-and-serving-lab.onrender.com/)) — From-scratch 628k-param PyTorch Transformer (`84.59%` IMDB) with dual ONNX graphs (`11.3×` FP32 speedup at T=16, `3.64×` smaller INT8), 281 MB Docker image, and 36/36 parity checks.
 * **[ASHA-Vani](https://github.com/abhinotnow/ASHA-Vani)** ([Live](https://asha-vani-h9zr.onrender.com/)) — *Winner, Two-Person Army Award (Gnani.ai)* — Code-mixed Hindi/Tamil/Telugu voice-to-register pipeline with pre-LLM PII redaction, 9-rule deterministic triage, LangGraph workflow, and 100/100 offline tests.
 
-[Resume]([YOUR_RESUME_LINK](https://github.com/abhinotnow/abhinotnow/blob/main/Abhinav_Mucharla_Resume.pdf)) 
+[Resume]((https://github.com/abhinotnow/abhinotnow/blob/main/Abhinav_Mucharla_Resume.pdf)) 
