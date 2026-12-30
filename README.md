@@ -1,8 +1,7 @@
 ### Hi, I'm Abhinav
 
-I build AI systems and backend tooling—focused on deterministic guardrails, local-first privacy, and measured performance rather than wrapper demos.
+CS (AI & ML) undergrad. Currently interning at AIVOA and looking for Summer 2027 software / AI engineering internships.
 
-**Currently looking for:** Summer 2027 Software / AI Engineering internships.  
 **Core stack:** Python · SQL · FastAPI · PostgreSQL · PyTorch · ONNX Runtime · Docker · GitHub Actions · pytest · Playwright
 
 #### Highlighted Projects
